@@ -1,0 +1,1482 @@
+{
+  "metadata": {
+    "title": "US State Mortgage Regulatory Requirements",
+    "version": "2026.1",
+    "lastUpdated": "2026-03",
+    "sources": [
+      "NMLS Resource Center (mortgage.nationwidelicensingsystem.org)",
+      "CFPB Compliance Resources (consumerfinance.gov)",
+      "Integrity Mortgage Licensing (integritymortgagelicensing.com)",
+      "NCLC Predatory Lending Research (nclc.org)",
+      "OnCourse Learning State Requirements (oncourselearning.com)"
+    ],
+    "disclaimer": "For informational purposes only. Verify all requirements with official state regulators before making compliance decisions."
+  },
+  "states": {
+    "AL": {
+      "name": "Alabama",
+      "abbreviation": "AL",
+      "regulator": {
+        "name": "Alabama Banking Department",
+        "url": "https://www.banking.alabama.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Broker License", "Mortgage Lender License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 75000, "note": "Scales by license type" },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["Ala. Code § 5-25-1 et seq. (Mortgage Brokers Licensing Act)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "AK": {
+      "name": "Alaska",
+      "abbreviation": "AK",
+      "regulator": {
+        "name": "Alaska Division of Banking & Securities",
+        "url": "https://www.commerce.alaska.gov/web/dbs"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Lender License", "Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 75000, "lender": 75000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["AS 06.60.010 et seq. (Mortgage Lending Regulation Act)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "AZ": {
+      "name": "Arizona",
+      "abbreviation": "AZ",
+      "regulator": {
+        "name": "Arizona Department of Financial Institutions",
+        "url": "https://difi.az.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Broker License", "Mortgage Banker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 10000, "lender": 100000, "note": "Banker bond scales with volume up to $100,000" },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["A.R.S. § 6-901 et seq. (Mortgage Brokers)", "A.R.S. § 6-941 et seq. (Mortgage Bankers)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "AR": {
+      "name": "Arkansas",
+      "abbreviation": "AR",
+      "regulator": {
+        "name": "Arkansas Securities Department",
+        "url": "https://securities.arkansas.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Broker License", "Mortgage Banker License", "Mortgage Servicer License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 100000, "lender": 100000, "servicer": 100000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["A.C.A. § 23-39-501 et seq. (Arkansas Fair Mortgage Lending Act)"],
+      "usuryCap": 17,
+      "usuryCitation": "Ark. Const. Art. 19 § 13",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": true,
+      "triggerLeadCitation": "Act 553 (2025)"
+    },
+    "CA": {
+      "name": "California",
+      "abbreviation": "CA",
+      "regulator": {
+        "name": "California Dept. of Financial Protection & Innovation (DFPI)",
+        "url": "https://dfpi.ca.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": [
+          "California Residential Mortgage Lending Act (CRMLA) License",
+          "California Finance Lenders Law (CFLL) License",
+          "Real Estate Broker License (DRE)"
+        ]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 50000, "lender": 50000 },
+        "netWorthRequirement": { "crmla": 250000, "cfll": 25000 },
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 2,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": [
+        "Cal. Fin. Code §§ 50000–50706 (CRMLA)",
+        "Cal. Fin. Code §§ 22000–22780 (CFLL)",
+        "Cal. Fin. Code § 4970 et seq. (Covered Loan Law)"
+      ],
+      "usuryCap": 10,
+      "usuryCitation": "Cal. Const. Art. XV § 1 (unlicensed lenders only)",
+      "highCostLoanLaw": true,
+      "highCostLawName": "Covered Loan Law",
+      "highCostCitation": "Cal. Fin. Code § 4970",
+      "escrowInterestRequired": true,
+      "escrowInterestRate": 2,
+      "escrowCitation": "Cal. Civil Code § 2954.8",
+      "triggerLeadLaw": false
+    },
+    "CO": {
+      "name": "Colorado",
+      "abbreviation": "CO",
+      "regulator": {
+        "name": "Colorado Division of Real Estate",
+        "url": "https://dre.colorado.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Company Registration", "Supervised Lender License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 25000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["C.R.S. § 12-10-701 et seq. (Mortgage Loan Originators)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "CT": {
+      "name": "Connecticut",
+      "abbreviation": "CT",
+      "regulator": {
+        "name": "Connecticut Banking Department",
+        "url": "https://portal.ct.gov/DOB"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["First Mortgage Lender License", "First Mortgage Broker License", "Second Mortgage Lender/Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 50000, "lender": 150000, "note": "Scales with volume" },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["C.G.S. § 36a-485 et seq.", "C.G.S. § 36a-746 (Anti-Predatory)"],
+      "usuryCap": 12,
+      "usuryCitation": "C.G.S. § 37-4 (unlicensed only)",
+      "highCostLoanLaw": true,
+      "highCostLawName": "Connecticut Mortgage Anti-Predatory Statute",
+      "highCostCitation": "C.G.S. § 36a-746",
+      "escrowInterestRequired": true,
+      "escrowInterestNote": "Rate tied to Federal Funds Rate",
+      "triggerLeadLaw": false
+    },
+    "DE": {
+      "name": "Delaware",
+      "abbreviation": "DE",
+      "regulator": {
+        "name": "Delaware Office of the State Bank Commissioner",
+        "url": "https://banking.delaware.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Loan Broker License", "Licensed Lender License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 25000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["5 Del. Code § 2101 et seq."],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "FL": {
+      "name": "Florida",
+      "abbreviation": "FL",
+      "regulator": {
+        "name": "Florida Office of Financial Regulation (OFR)",
+        "url": "https://www.flofr.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Lender License", "Correspondent Lender License", "Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 10000, "lender": 25000 },
+        "netWorthRequirement": { "broker": 25000, "lender": 63000 },
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 2,
+        "annualCEHours": 14,
+        "stateSpecificCEHours": 6,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["Fla. Stat. §§ 494.001–494.0077 (Mortgage Brokerage and Mortgage Lending Act)"],
+      "usuryCap": 18,
+      "usuryCitation": "Fla. Stat. § 687.02",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "GA": {
+      "name": "Georgia",
+      "abbreviation": "GA",
+      "regulator": {
+        "name": "Georgia Department of Banking & Finance",
+        "url": "https://dbf.georgia.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Lender License", "Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 150000, "lender": 150000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 2,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": [
+        "O.C.G.A. § 7-1-1000 et seq. (Residential Mortgage Act)",
+        "O.C.G.A. §§ 7-6A-1 et seq. (Georgia Fair Lending Act)"
+      ],
+      "usuryCap": null,
+      "highCostLoanLaw": true,
+      "highCostLawName": "Georgia Fair Lending Act",
+      "highCostCitation": "O.C.G.A. §§ 7-6A-1 et seq.",
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": true,
+      "triggerLeadCitation": "HB 1071 (2024)"
+    },
+    "HI": {
+      "name": "Hawaii",
+      "abbreviation": "HI",
+      "regulator": {
+        "name": "Hawaii Division of Financial Institutions",
+        "url": "https://cca.hawaii.gov/dfi"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Loan Originator Company License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 25000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["HRS § 454F-1 et seq."],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "ID": {
+      "name": "Idaho",
+      "abbreviation": "ID",
+      "regulator": {
+        "name": "Idaho Department of Finance",
+        "url": "https://finance.idaho.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Broker/Lender License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 20000, "lender": 20000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["Idaho Code § 26-3101 et seq."],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": true,
+      "triggerLeadCitation": "HB 349 (2025)"
+    },
+    "IL": {
+      "name": "Illinois",
+      "abbreviation": "IL",
+      "regulator": {
+        "name": "Illinois Department of Financial & Professional Regulation (IDFPR)",
+        "url": "https://idfpr.illinois.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Residential Mortgage License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 25000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": [
+        "205 ILCS 635 (Residential Mortgage License Act)",
+        "815 ILCS 137 (High Risk Home Loan Act)"
+      ],
+      "usuryCap": null,
+      "highCostLoanLaw": true,
+      "highCostLawName": "High Risk Home Loan Act",
+      "highCostCitation": "815 ILCS 137",
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "IN": {
+      "name": "Indiana",
+      "abbreviation": "IN",
+      "regulator": {
+        "name": "Indiana Department of Financial Institutions (DFI)",
+        "url": "https://www.in.gov/dfi"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["First Lien Mortgage Lending License", "Mortgage Lending License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 50000, "lender": 50000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["I.C. § 24-4.4-1-101 et seq. (Uniform Consumer Credit Code)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "IA": {
+      "name": "Iowa",
+      "abbreviation": "IA",
+      "regulator": {
+        "name": "Iowa Division of Banking",
+        "url": "https://idob.iowa.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Banker License", "Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 100000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["Iowa Code § 535B.1 et seq."],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": true,
+      "triggerLeadLaw": true,
+      "triggerLeadCitation": "SF 2340 (2024)"
+    },
+    "KS": {
+      "name": "Kansas",
+      "abbreviation": "KS",
+      "regulator": {
+        "name": "Kansas Office of the State Bank Commissioner",
+        "url": "https://www.osbckansas.org"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Company License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 25000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["K.S.A. § 9-2201 et seq. (Kansas Mortgage Business Act)"],
+      "usuryCap": 36,
+      "usuryCitation": "K.S.A. § 16a-2-401 (increased to 36% flat, effective Jan 1, 2025)",
+      "usuryCap2025Change": "Changed from tiered rate (36%/21%) to flat 36% on all loans",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "KY": {
+      "name": "Kentucky",
+      "abbreviation": "KY",
+      "regulator": {
+        "name": "Kentucky Department of Financial Institutions (DFI)",
+        "url": "https://kfi.ky.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Loan Company License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 50000, "lender": 50000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["KRS § 286.8-010 et seq. (Mortgage Loan Companies Act)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "LA": {
+      "name": "Louisiana",
+      "abbreviation": "LA",
+      "regulator": {
+        "name": "Louisiana Office of Financial Institutions (OFI)",
+        "url": "https://ofi.la.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Residential Mortgage Lending License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 50000, "lender": 50000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["La. R.S. § 6:1081 et seq. (Residential Mortgage Lending Act)"],
+      "usuryCap": 12,
+      "usuryCitation": "La. R.S. § 9:3509 (conventional unless agreed otherwise)",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "ME": {
+      "name": "Maine",
+      "abbreviation": "ME",
+      "regulator": {
+        "name": "Maine Bureau of Consumer Credit Protection",
+        "url": "https://www.maine.gov/pfr/consumercredit"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Supervised Lender License", "Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 100000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["9-A M.R.S.A. § 1-101 et seq. (Maine Consumer Credit Code)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": true,
+      "triggerLeadLaw": false
+    },
+    "MD": {
+      "name": "Maryland",
+      "abbreviation": "MD",
+      "regulator": {
+        "name": "Maryland Commissioner of Financial Regulation",
+        "url": "https://www.dllr.state.md.us/finance"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Lender License", "Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 50000, "lender": 50000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": [
+        "Md. Code, Fin. Inst. Art. § 11-501 et seq.",
+        "Md. Code, Fin. Inst. Art. § 12-109 (Escrow Interest)"
+      ],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": true,
+      "escrowInterestRate": 3,
+      "escrowCitation": "Md. Code, Fin. Inst. Art. § 12-109",
+      "triggerLeadLaw": false
+    },
+    "MA": {
+      "name": "Massachusetts",
+      "abbreviation": "MA",
+      "regulator": {
+        "name": "Massachusetts Division of Banks",
+        "url": "https://www.mass.gov/orgs/division-of-banks"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Lender License", "Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 100000, "lender": 100000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": [
+        "M.G.L. c. 255E (Mortgage Lenders & Brokers)",
+        "M.G.L. c. 183C (Predatory Home Loan Practices Act)"
+      ],
+      "usuryCap": null,
+      "highCostLoanLaw": true,
+      "highCostLawName": "Predatory Home Loan Practices Act",
+      "highCostCitation": "M.G.L. c. 183C; 209 CMR 32.32",
+      "escrowInterestRequired": true,
+      "escrowInterestNote": "Rate tied to Federal Funds Rate",
+      "triggerLeadLaw": false
+    },
+    "MI": {
+      "name": "Michigan",
+      "abbreviation": "MI",
+      "regulator": {
+        "name": "Michigan Department of Insurance & Financial Services (DIFS)",
+        "url": "https://www.michigan.gov/difs"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Broker License", "Mortgage Lender License", "Mortgage Servicer License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 25000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["M.C.L. § 445.1651 et seq. (Mortgage Brokers, Lenders, & Servicers Licensing Act)"],
+      "usuryCap": null,
+      "usuryCitation": "M.C.L. § 438.31 (11% or 1% above FHLB rate, whichever is higher)",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "MN": {
+      "name": "Minnesota",
+      "abbreviation": "MN",
+      "regulator": {
+        "name": "Minnesota Department of Commerce",
+        "url": "https://mn.gov/commerce"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Residential Mortgage Originator License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 100000, "lender": 100000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["Minn. Stat. § 58A.01 et seq. (Residential Mortgage Originator & Servicer Licensing Act)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": true,
+      "triggerLeadLaw": false
+    },
+    "MS": {
+      "name": "Mississippi",
+      "abbreviation": "MS",
+      "regulator": {
+        "name": "Mississippi Department of Banking & Consumer Finance",
+        "url": "https://www.dbcf.ms.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Broker License", "Mortgage Lender License", "Mortgage Servicer License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 150000, "lender": 150000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["Miss. Code § 81-18-1 et seq. (Mortgage Consumer Protection Law)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false,
+      "notes": "Credit Availability Act extended to July 1, 2030 (2025 legislation); max loan increased to $3,250"
+    },
+    "MO": {
+      "name": "Missouri",
+      "abbreviation": "MO",
+      "regulator": {
+        "name": "Missouri Division of Finance",
+        "url": "https://finance.mo.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Company License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 20000, "lender": 20000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["Mo. Rev. Stat. § 443.500 et seq."],
+      "usuryCap": null,
+      "usuryCitation": "Mo. Const. Art. IV § 5 (10% for unlicensed)",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "MT": {
+      "name": "Montana",
+      "abbreviation": "MT",
+      "regulator": {
+        "name": "Montana Division of Banking & Financial Institutions",
+        "url": "https://banking.mt.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Montana Mortgage Broker License", "Montana Mortgage Lender License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 100000, "note": "Scales with loan volume; up to $100,000" },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["Mont. Code § 32-9-101 et seq. (Montana Mortgage Act)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "NE": {
+      "name": "Nebraska",
+      "abbreviation": "NE",
+      "regulator": {
+        "name": "Nebraska Department of Banking & Finance",
+        "url": "https://dbf.nebraska.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Nebraska Mortgage Banker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 100000, "lender": 100000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["Neb. Rev. Stat. § 45-701 et seq. (Residential Mortgage Licensing Act)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "NV": {
+      "name": "Nevada",
+      "abbreviation": "NV",
+      "regulator": {
+        "name": "Nevada Division of Mortgage Lending",
+        "url": "https://mld.nv.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Banker License", "Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 50000, "lender": 50000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 1,
+        "annualCEHours": 10,
+        "stateSpecificCEHours": 3,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["NRS Chapter 645B (Mortgage Brokers & Mortgage Agents)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "NH": {
+      "name": "New Hampshire",
+      "abbreviation": "NH",
+      "regulator": {
+        "name": "New Hampshire Banking Department",
+        "url": "https://www.banking.nh.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Banker License", "Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 100000, "lender": 200000, "note": "Lender bond higher for larger operations" },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["N.H. Rev. Stat. § 397-A:1 et seq. (Mortgage Bankers & Brokers)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": true,
+      "triggerLeadLaw": false
+    },
+    "NJ": {
+      "name": "New Jersey",
+      "abbreviation": "NJ",
+      "regulator": {
+        "name": "New Jersey Department of Banking & Insurance (DOBI)",
+        "url": "https://www.state.nj.us/dobi"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Residential Mortgage Lender License", "Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 150000, "lender": 150000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": [
+        "N.J.S.A. 17:11C-51 et seq. (Residential Mortgage Lending Act)",
+        "N.J.S.A. 46:10B-22 et seq. (Home Ownership Security Act)"
+      ],
+      "usuryCap": 30,
+      "usuryCitation": "N.J.S.A. 31:1-1 (criminal usury)",
+      "highCostLoanLaw": true,
+      "highCostLawName": "New Jersey Home Ownership Security Act (HOSA)",
+      "highCostCitation": "N.J.S.A. 46:10B-22 et seq.",
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "NM": {
+      "name": "New Mexico",
+      "abbreviation": "NM",
+      "regulator": {
+        "name": "New Mexico Financial Institutions Division (FID)",
+        "url": "https://www.rld.nm.gov/financial-institutions"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Loan Company License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 50000, "lender": 50000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["N.M. Stat. § 58-21A-1 et seq. (Mortgage Loan Company Act)"],
+      "usuryCap": 36,
+      "usuryCitation": "N.M. Stat. § 58-15-1 (small loan cap)",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "NY": {
+      "name": "New York",
+      "abbreviation": "NY",
+      "regulator": {
+        "name": "New York Department of Financial Services (NYDFS)",
+        "url": "https://www.dfs.ny.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Banker License", "Registered Mortgage Broker"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 10000, "lender": 500000, "note": "Scales significantly with volume; up to $500,000 for bankers" },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 3,
+        "annualCEHours": 11,
+        "stateSpecificCEHours": 3,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": [
+        "N.Y. Banking Law §§ 590–598 (Mortgage Bankers & Brokers)",
+        "N.Y. Banking Law § 6-l (High-Cost Home Loan Law)",
+        "N.Y. Banking Law § 6-m (Subprime Home Loans)",
+        "N.Y. Banking Law § 14-b (Escrow Interest)"
+      ],
+      "usuryCap": 25,
+      "usuryCitation": "N.Y. Penal Law § 190.40 (criminal usury); N.Y. Gen. Oblig. Law § 5-501 (16% civil ceiling, with exceptions)",
+      "highCostLoanLaw": true,
+      "highCostLawName": "New York High-Cost Home Loan Law",
+      "highCostCitation": "N.Y. Banking Law § 6-l",
+      "escrowInterestRequired": true,
+      "escrowInterestRate": 2,
+      "escrowCitation": "N.Y. Banking Law § 14-b",
+      "triggerLeadLaw": false
+    },
+    "NC": {
+      "name": "North Carolina",
+      "abbreviation": "NC",
+      "regulator": {
+        "name": "North Carolina Commissioner of Banks",
+        "url": "https://www.nccob.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Mortgage Lender License", "Mortgage Servicer License", "Exempt Company Registration"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 75000, "lender": 150000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": [
+        "N.C. Gen. Stat. § 53-244.001 et seq. (SAFE Mortgage Licensing Act of NC)",
+        "N.C. Gen. Stat. § 24-1.1E (Predatory Home Loan Act)"
+      ],
+      "usuryCap": null,
+      "highCostLoanLaw": true,
+      "highCostLawName": "North Carolina Predatory Home Loan Act",
+      "highCostCitation": "N.C. Gen. Stat. § 24-1.1E",
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "ND": {
+      "name": "North Dakota",
+      "abbreviation": "ND",
+      "regulator": {
+        "name": "North Dakota Department of Financial Institutions",
+        "url": "https://www.nd.gov/dfi"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["North Dakota Mortgage Lender License", "Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 25000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["N.D.C.C. § 13-10-01 et seq. (Money Brokers)"],
+      "usuryCap": null,
+      "usuryCitation": "N.D.C.C. § 47-14-09 (5.5% over 6-month T-bill for certain first mortgages)",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "OH": {
+      "name": "Ohio",
+      "abbreviation": "OH",
+      "regulator": {
+        "name": "Ohio Division of Financial Institutions",
+        "url": "https://com.ohio.gov/divisions/financial-institutions"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Residential Mortgage Lending Act (RMLA) Certificate of Registration"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 50000, "lender": 50000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["Ohio Rev. Code § 1322.01 et seq. (Residential Mortgage Lending Act)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "OK": {
+      "name": "Oklahoma",
+      "abbreviation": "OK",
+      "regulator": {
+        "name": "Oklahoma Department of Consumer Credit",
+        "url": "https://www.ok.gov/okdocc"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Oklahoma Mortgage Broker License", "Oklahoma Mortgage Lender License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 25000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["59 Okla. Stat. § 2080 et seq. (Mortgage Broker Registration Act)"],
+      "usuryCap": 36,
+      "usuryCitation": "Inflation-adjusted annually; 2025 max APR for $2,000 2-year loan raised to 56%",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "OR": {
+      "name": "Oregon",
+      "abbreviation": "OR",
+      "regulator": {
+        "name": "Oregon Division of Financial Regulation (DFR)",
+        "url": "https://dfr.oregon.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Oregon Mortgage Lender License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 50000, "lender": 50000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 1,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["O.R.S. § 86A.095 et seq. (Mortgage Bankers & Brokers)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": true,
+      "triggerLeadLaw": false
+    },
+    "PA": {
+      "name": "Pennsylvania",
+      "abbreviation": "PA",
+      "regulator": {
+        "name": "Pennsylvania Department of Banking & Securities",
+        "url": "https://www.dobs.pa.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Pennsylvania Mortgage Lender License", "Pennsylvania Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 100000, "lender": 100000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true,
+        "additionalNote": "Fingerprint cards required for control persons (mail submission)"
+      },
+      "keyStatutes": ["7 P.S. § 6101 et seq. (Mortgage Licensing Act)"],
+      "usuryCap": null,
+      "usuryCitation": "Act 6 (6% criminal for unlicensed; licensed exempt)",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "RI": {
+      "name": "Rhode Island",
+      "abbreviation": "RI",
+      "regulator": {
+        "name": "Rhode Island Division of Banking",
+        "url": "https://dbr.ri.gov/banking"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Rhode Island Lender License", "Loan Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 50000, "lender": 50000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["R.I. Gen. Laws § 19-14.10-1 et seq."],
+      "usuryCap": 21,
+      "usuryCitation": "R.I. Gen. Laws § 6-26-2 (unlicensed lenders)",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": true,
+      "triggerLeadLaw": false
+    },
+    "SC": {
+      "name": "South Carolina",
+      "abbreviation": "SC",
+      "regulator": {
+        "name": "South Carolina Department of Consumer Affairs (SCDCA)",
+        "url": "https://consumer.sc.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["South Carolina Mortgage Lender/Servicer License", "Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 25000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["S.C. Code § 37-22-110 et seq. (SC Residential Mortgage Lending Act)"],
+      "usuryCap": null,
+      "usuryCitation": "S.C. Code § 34-31-20 (8.75% + prime rate for general; exempt for licensed)",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "SD": {
+      "name": "South Dakota",
+      "abbreviation": "SD",
+      "regulator": {
+        "name": "South Dakota Division of Banking",
+        "url": "https://dlr.sd.gov/banking"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["South Dakota Mortgage Lender License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 25000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["S.D.C.L. § 54-14-1 et seq."],
+      "usuryCap": null,
+      "usuryCitation": "South Dakota removed usury caps in 1980s",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "TN": {
+      "name": "Tennessee",
+      "abbreviation": "TN",
+      "regulator": {
+        "name": "Tennessee Department of Financial Institutions (TDFI)",
+        "url": "https://www.tn.gov/tdfi"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Tennessee Mortgage License (Industrial Loan)"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 90000, "lender": 90000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["T.C.A. § 45-13-101 et seq. (Tennessee Residential Lending, Brokerage & Servicing Act)"],
+      "usuryCap": 36,
+      "usuryCitation": "T.C.A. § 47-14-102 (2025: max rate increased to 36%; origination fee raised to 12.5%)",
+      "usuryCap2025Change": "Increased from 30% to 36%; origination fee from 10% to 12.5%; applicable to all loans $100+",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "TX": {
+      "name": "Texas",
+      "abbreviation": "TX",
+      "regulator": {
+        "name": "Texas Department of Savings & Mortgage Lending (SML)",
+        "url": "https://www.sml.texas.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Texas Mortgage Banker Registration", "Residential Mortgage Loan Originator License"]
+      },
+      "licensing": {
+        "suretyBond": null,
+        "netWorthRequirement": { "banker": "Varies by volume; generally $25,000+" },
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 3,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true,
+        "additionalNote": "No surety bond; net worth requirement used instead"
+      },
+      "keyStatutes": ["Tex. Fin. Code § 156.001 et seq. (Mortgage Banker Registration Act)"],
+      "usuryCap": 10,
+      "usuryCitation": "Tex. Const. Art. XVI § 11 (constitutional cap; licensed lenders exempt)",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "UT": {
+      "name": "Utah",
+      "abbreviation": "UT",
+      "regulator": {
+        "name": "Utah Department of Financial Institutions (DFI)",
+        "url": "https://dfi.utah.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Utah Mortgage Entity License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 25000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["Utah Code § 61-2c-101 et seq. (Residential Mortgage Practices and Licensing Act)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": true,
+      "triggerLeadLaw": true,
+      "triggerLeadCitation": "HB 236 (2025)"
+    },
+    "VT": {
+      "name": "Vermont",
+      "abbreviation": "VT",
+      "regulator": {
+        "name": "Vermont Department of Financial Regulation (DFR)",
+        "url": "https://dfr.vermont.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Vermont Lender License", "Vermont Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 20000, "lender": 20000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["8 V.S.A. § 2200 et seq. (Mortgage Bankers & Brokers)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": true,
+      "triggerLeadLaw": false
+    },
+    "VA": {
+      "name": "Virginia",
+      "abbreviation": "VA",
+      "regulator": {
+        "name": "Virginia Bureau of Financial Institutions (BFI)",
+        "url": "https://www.scc.virginia.gov/pages/Mortgage-Industry"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Virginia Mortgage Lender License", "Virginia Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 25000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["Va. Code § 6.2-1600 et seq. (Mortgage Lenders & Mortgage Brokers)"],
+      "usuryCap": 12,
+      "usuryCitation": "Va. Code § 6.2-303 (general; licensed lenders exempt)",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "WA": {
+      "name": "Washington",
+      "abbreviation": "WA",
+      "regulator": {
+        "name": "Washington Department of Financial Institutions (DFI)",
+        "url": "https://dfi.wa.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Consumer Loan Company License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 60000, "lender": 60000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 1,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["RCW § 31.04.005 et seq. (Consumer Loan Act)"],
+      "usuryCap": 12,
+      "usuryCitation": "RCW § 19.52.020 (12% per annum; licensed lenders exempt)",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "WV": {
+      "name": "West Virginia",
+      "abbreviation": "WV",
+      "regulator": {
+        "name": "West Virginia Division of Financial Institutions",
+        "url": "https://dfi.wv.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["West Virginia Mortgage Lender License", "Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 50000, "lender": 50000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["W. Va. Code § 31-17-1 et seq. (Residential Mortgage Lender, Broker & Servicer Act)"],
+      "usuryCap": 8,
+      "usuryCitation": "W. Va. Code § 47-6-5 (general; licensed exempt)",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "WI": {
+      "name": "Wisconsin",
+      "abbreviation": "WI",
+      "regulator": {
+        "name": "Wisconsin Department of Financial Institutions (DFI)",
+        "url": "https://www.wdfi.org"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Wisconsin Mortgage Banker License", "Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 120000, "lender": 120000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["Wis. Stat. § 224.71 et seq. (Mortgage Bankers — State Banking Law)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": true,
+      "triggerLeadLaw": false
+    },
+    "WY": {
+      "name": "Wyoming",
+      "abbreviation": "WY",
+      "regulator": {
+        "name": "Wyoming Division of Banking",
+        "url": "https://www.wyomingbankingdivision.wyo.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["Wyoming Mortgage Lender License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 25000, "lender": 25000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["Wyo. Stat. § 40-23-101 et seq. (Wyoming Residential Mortgage Practices Act)"],
+      "usuryCap": null,
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    },
+    "DC": {
+      "name": "District of Columbia",
+      "abbreviation": "DC",
+      "regulator": {
+        "name": "DC Department of Insurance, Securities & Banking (DISB)",
+        "url": "https://disb.dc.gov"
+      },
+      "nmls": {
+        "participates": true,
+        "licenseTypes": ["DC Mortgage Lender License", "DC Mortgage Broker License"]
+      },
+      "licensing": {
+        "suretyBond": { "broker": 50000, "lender": 50000 },
+        "netWorthRequirement": null,
+        "preEducationHours": 20,
+        "stateSpecificPEHours": 0,
+        "annualCEHours": 8,
+        "stateSpecificCEHours": 1,
+        "backgroundCheckRequired": true,
+        "creditCheckRequired": true
+      },
+      "keyStatutes": ["D.C. Code § 26-1101 et seq. (Mortgage Lenders & Brokers Act)"],
+      "usuryCap": 24,
+      "usuryCitation": "D.C. Code § 28-3301",
+      "highCostLoanLaw": false,
+      "escrowInterestRequired": false,
+      "triggerLeadLaw": false
+    }
+  }
+}
